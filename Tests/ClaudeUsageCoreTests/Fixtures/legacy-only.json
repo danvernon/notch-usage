@@ -1,0 +1,20 @@
+{
+  "cachedUsageUtilization": {
+    "fetchedAtMs": 1784566916328,
+    "accountUuid": "22222222-2222-2222-2222-222222222222",
+    "utilization": {
+      "five_hour": {
+        "utilization": 71,
+        "resets_at": "2026-07-20T19:50:00.250509+00:00"
+      },
+      "seven_day": {
+        "utilization": 40,
+        "resets_at": "2026-07-21T00:00:00.250539+00:00"
+      },
+      "seven_day_opus": null,
+      "seven_day_sonnet": null,
+      "extra_usage": null,
+      "limits": []
+    }
+  }
+}

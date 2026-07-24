@@ -1,0 +1,12 @@
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+.DS_Store
+dist/
+
+# Never commit real Claude Code config — it contains accountUuid,
+# emailAddress, organizationUuid and userID. Fixtures must be scrubbed.
+.claude.json
+claude.json
+**/*.real.json

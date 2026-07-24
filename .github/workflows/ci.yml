@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    # SPM + AppKit + Swift Testing all need a real macOS toolchain; there is
+    # no meaningful Linux target for this project.
+    runs-on: macos-15
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select Xcode
+        uses: maxim-lobanov/setup-xcode@v1
+        with:
+          # A hardcoded path like /Applications/Xcode_16.app breaks the moment
+          # GitHub rotates the runner's default Xcode (16.0 -> 16.4 already
+          # happened on macos-15). "latest-stable" tracks whatever the image
+          # actually ships.
+          xcode-version: latest-stable
+
+      - name: Swift version
+        run: swift --version
+
+      - name: Build
+        run: swift build
+
+      - name: Test
+        run: swift test
+
+      - name: Build release bundle
+        run: ./scripts/bundle.sh

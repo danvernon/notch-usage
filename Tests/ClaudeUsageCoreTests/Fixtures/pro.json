@@ -1,0 +1,61 @@
+{
+  "hasAvailableSubscription": false,
+  "cachedExtraUsageDisabledReason": "out_of_credits",
+  "cachedUsageUtilization": {
+    "fetchedAtMs": 1784566916328,
+    "accountUuid": "00000000-0000-0000-0000-000000000000",
+    "utilization": {
+      "five_hour": {
+        "utilization": 93,
+        "resets_at": "2026-07-20T19:50:00.250509+00:00",
+        "limit_dollars": null,
+        "used_dollars": null,
+        "remaining_dollars": null
+      },
+      "seven_day": {
+        "utilization": 62,
+        "resets_at": "2026-07-21T00:00:00.250539+00:00",
+        "limit_dollars": null,
+        "used_dollars": null,
+        "remaining_dollars": null
+      },
+      "seven_day_oauth_apps": null,
+      "seven_day_opus": null,
+      "seven_day_sonnet": null,
+      "tangelo": null,
+      "iguana_necktie": null,
+      "nimbus_quill": null,
+      "extra_usage": {
+        "is_enabled": false,
+        "monthly_limit": 4000,
+        "used_credits": 0,
+        "utilization": 0,
+        "currency": "GBP",
+        "decimal_places": 2,
+        "disabled_reason": "out_of_credits",
+        "daily": null,
+        "weekly": null
+      },
+      "limits": [
+        {
+          "kind": "session",
+          "group": "session",
+          "percent": 93,
+          "severity": "critical",
+          "resets_at": "2026-07-20T19:50:00.250509+00:00",
+          "scope": null,
+          "is_active": true
+        },
+        {
+          "kind": "weekly_all",
+          "group": "weekly",
+          "percent": 62,
+          "severity": "normal",
+          "resets_at": "2026-07-21T00:00:00.250539+00:00",
+          "scope": null,
+          "is_active": false
+        }
+      ]
+    }
+  }
+}

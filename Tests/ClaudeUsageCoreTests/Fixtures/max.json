@@ -1,0 +1,57 @@
+{
+  "cachedUsageUtilization": {
+    "fetchedAtMs": 1784566916328,
+    "accountUuid": "11111111-1111-1111-1111-111111111111",
+    "utilization": {
+      "extra_usage": {
+        "is_enabled": true,
+        "monthly_limit": 4000,
+        "used_credits": 1250,
+        "utilization": 31,
+        "currency": "GBP",
+        "decimal_places": 2,
+        "disabled_reason": null,
+        "daily": null,
+        "weekly": null
+      },
+      "limits": [
+        {
+          "kind": "session",
+          "group": "session",
+          "percent": 12,
+          "severity": "normal",
+          "resets_at": "2026-07-20T19:50:00.250509+00:00",
+          "scope": null,
+          "is_active": true
+        },
+        {
+          "kind": "weekly_all",
+          "group": "weekly",
+          "percent": 45,
+          "severity": "normal",
+          "resets_at": "2026-07-24T00:00:00.250539+00:00",
+          "scope": null,
+          "is_active": false
+        },
+        {
+          "kind": "weekly_opus",
+          "group": "weekly",
+          "percent": 88,
+          "severity": "warning",
+          "resets_at": "2026-07-24T00:00:00.250539+00:00",
+          "scope": null,
+          "is_active": false
+        },
+        {
+          "kind": "atlas_pergola",
+          "group": "weekly",
+          "percent": 3,
+          "severity": "brand_new_severity",
+          "resets_at": "2026-07-24T00:00:00.250539+00:00",
+          "scope": null,
+          "is_active": false
+        }
+      ]
+    }
+  }
+}
